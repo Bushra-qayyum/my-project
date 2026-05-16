@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drezoc Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+<body class="light">
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">
+        <img src="assets/images/logo-sm.png" alt="Drezoc" />
+        <span>DREZOC</span>
+      </div>
+      <nav>
+        <ul>
+          <li data-page="dashboard" class="active"><i class="fa-solid fa-chart-line"></i><span>Dashboard</span></li>
+          <li data-page="users"><i class="fa-solid fa-users"></i><span>Users</span></li>
+          <li data-page="settings"><i class="fa-solid fa-cog"></i><span>Settings</span></li>
+        </ul>
+      </nav>
+      <!-- Dots toggle button -->
+      <button class="toggle-sidebar" id="sidebarDotsToggle">
+        <i class="fa-solid fa-ellipsis-h"></i>
+      </button>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main">
+      <header class="topbar">
+        <div class="left">
+          <div class="logo-text">
+            <img src="assets/images/logo-sm.png" alt="Logo" class="small-logo" />
+            <span class="brand-name">Drezoc Admin Panel</span>
+          </div>
+          <div class="topbar-buttons">
+            <button id="hamburgerToggle"><i class="fa fa-bars"></i></button>
+          </div>
+        </div>
+        <div class="right">
+          <div class="dropdown">
+            <i class="fa fa-search dropdown-toggle" id="searchToggle"></i>
+            <div class="dropdown-menu" id="searchMenu">
+              <input type="text" placeholder="Search..." class="dropdown-input" />
+            </div>
+          </div>
+          <div class="dropdown">
+            <img src="assets/images/flags/us.jpg" class="flag dropdown-toggle" id="flagToggle" />
+            <ul class="dropdown-menu" id="flagMenu">
+              <li><img src="assets/images/flags/germany.jpg" /> German</li>
+              <li><img src="assets/images/flags/italy.jpg" /> Italian</li>
+              <li><img src="assets/images/flags/spain.jpg" /> Spanish</li>
+              <li><img src="assets/images/flags/russia.jpg" /> Russian</li>
+            </ul>
+          </div>
+          <div class="dropdown">
+            <i class="fa fa-bell dropdown-toggle" id="notifToggle"></i>
+            <ul class="dropdown-menu" id="notifMenu">
+              <li><strong>You have 3 new alerts</strong></li>
+              <li>Order #1234 has shipped</li>
+              <li>New user registered</li>
+              <li>Server rebooted</li>
+            </ul>
+          </div>
+          <button id="toggleTheme">🌙</button>
+          <div class="user-menu" id="userMenu">
+            <img src="assets/images/users/avatar-1.jpg" alt="User" class="avatar" id="userToggle">
+            <span>Henry <i class="fa fa-chevron-down"></i></span>
+            <div class="dropdown" id="userDropdown">
+              <p>Welcome !</p>
+              <ul>
+                <li><i class="fa fa-user"></i> My Account</li>
+                <li><i class="fa fa-cog"></i> Settings</li>
+                <li><i class="fa fa-lock"></i> Lock Screen</li>
+                <li><i class="fa fa-sign-out-alt"></i> Logout</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="content"></main>
+
+      <footer style="text-align:center; padding: 1rem; color:#aaa; font-size: 14px;">
+        2025 © Drezoc &nbsp;&nbsp; • &nbsp;&nbsp; Design & Develop by MyraStudio
+      </footer>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
